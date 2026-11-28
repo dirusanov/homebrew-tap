@@ -12,6 +12,7 @@ cask "vaulto-island" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Vaulto Island.app"
