@@ -27,3 +27,11 @@ brew uninstall --zap --cask vaulto-note                # …and its settings, hi
 Casks follow the latest GitHub release of each app automatically: a workflow runs
 `scripts/bump.sh` every 6 hours. Right after publishing a release you can run it
 yourself (`COMMIT=1 scripts/bump.sh`) or start the *Update casks* workflow.
+
+### Who uses the apps?
+
+The apps have no analytics. `scripts/usage.sh` adds up what GitHub already knows:
+archive downloads (Homebrew installs included), `appcast.xml` fetches — each installed
+app with automatic updates checks about once a day, so their daily growth approximates
+active installs — plus stars, page views and clones. `--save file.jsonl` appends a dated
+snapshot so you can compare days.
