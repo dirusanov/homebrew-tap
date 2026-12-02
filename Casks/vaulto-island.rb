@@ -1,6 +1,6 @@
 cask "vaulto-island" do
-  version "0.15.1"
-  sha256 "e7610c15d4d64759b6974d1f30b8d0ba580fe44fa62bc720c046866bfb218f8b"
+  version "0.16.0"
+  sha256 "b3aad8b447e2fd2170e0f02715676ec2c5b5dea8c76880142bce31d681d8ddf3"
 
   url "https://github.com/dirusanov/vaulto-island/releases/download/v#{version}/Vaulto-Island-#{version}.zip"
   name "Vaulto Island"
